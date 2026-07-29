@@ -15,11 +15,6 @@
 -  **Question Suggestion Engine**  
   Automatically generates relevant quiz and exam-style questions from your uploaded materials.
 
--  **Smart Querying Interface**  
-  Find specific information or get summaries from any section of your documents.
-
--  **Citations & References**  
-  Every answer is traceable with proper references from the source material.
 
 ---
 
@@ -27,7 +22,7 @@
 
 | Frontend     | Backend        | AI/NLP Services    | Database     | Other Tools      |
 |--------------|----------------|--------------------|--------------|------------------|
-| React.js  | Node.js / Express | Gemini 1.5 Pro API |  MongoDB     | Tailwind CSS, Vite |
+| React.js  | Node.js / Express |    Groq API        |  MongoDB     | Tailwind CSS, Vite |
 
 ---
 
@@ -40,10 +35,4 @@
 
 ---
 
-##  How to Run Locally
 
-1. Clone the repo:
-   ```bash
-   git clone https://github.com/arushi-866/BrAIn_Verse.git
-   cd Brainverse
-   ```
